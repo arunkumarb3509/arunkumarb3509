@@ -31,6 +31,9 @@ I love transforming ideas into real-world digital solutions.
 - 🌍 **Portfolio:**  
   https://personal-portfolio-l745v6g3g-aruns-projects-565d5d9e.vercel.app/
 
+**New Portfolio:**  
+  https://magenta-crumble-c1c1bb.netlify.app/
+  
 - 📄 **Resume:**  
   https://drive.google.com/file/d/1vCH-ERz4OthMXIXQJ0cSrwcgY865ZHsa/view
 
